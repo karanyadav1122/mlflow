@@ -8,9 +8,11 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 import dagshub
+dagshub.init(repo_owner='karanyadav1122', repo_name='mlflow', mlflow=True)
 
 
-mlflow.set_tracking_uri()
+
+mlflow.set_tracking_uri("https://dagshub.com/karanyadav1122/mlflow.mlflow")
 
 
 wine= load_wine()
@@ -21,7 +23,7 @@ y = wine.target
 
 X_train, X_test, y_train, y_test = train_test_split(X,y, test_size= .10, random_state= 42)
 
-max_depth = 8
+max_depth = 10
 n_estimators = 5
 
 mlflow.set_experiment("mlops-proj")
