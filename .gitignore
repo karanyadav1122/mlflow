@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+
+# MLflow (IMPORTANT)
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Data / Artifacts
+*.csv
+*.parquet
+*.json
+*.png
+*.jpg
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
